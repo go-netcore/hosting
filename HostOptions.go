@@ -1,0 +1,18 @@
+// Copyright (c) 2025 18lii. All rights reserved. Use of this
+// source code is governed by Apache-style license that can
+// be found in the LICENSE file.
+
+package hosting
+
+import "time"
+
+type HostOptions struct {
+	Environment            string
+	StartupPackage         string
+	ContentRootPath        string
+	ShutdownTimeout			time.Duration
+	PreventHostingStartup  	bool
+	SuppressStatusMessages 	bool
+	DetailedErrors         	bool
+	CaptureStartupErrors   	bool
+}
