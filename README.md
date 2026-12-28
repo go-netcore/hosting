@@ -18,9 +18,9 @@
 ## 使用要求
 
 - Go 1.21 或更高版本。
-- `github.com/go-netcore/abs v1.0.8` 或兼容版本。
+- `github.com/go-netcore/abs v1.0.9` 或兼容版本。
 - `github.com/go-netcore/core v1.0.8` 或兼容版本。
-- `github.com/go-netcore/configuration v1.0.6` 或兼容版本。
+- `github.com/go-netcore/configuration v1.0.7` 或兼容版本。
 - `github.com/go-netcore/ginject v1.0.8` 或兼容版本。
 - `github.com/go-netcore/options v1.0.9` 或兼容版本。
 

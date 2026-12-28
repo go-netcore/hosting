@@ -1,7 +1,7 @@
-github.com/go-netcore/abs v1.0.8 h1:ix3FCNgg8sHtFCqnbMSfsddYgCkBamrsrUbSQjB9mNQ=
-github.com/go-netcore/abs v1.0.8/go.mod h1:m763aXArZx1DI/6FWhZwN83EOpfCQwzUV3UoUdqwLLg=
-github.com/go-netcore/configuration v1.0.6 h1:TdWW+6ynOWvL1kumEfuN+SgkRI+k2Qxtruk39+BRLVA=
-github.com/go-netcore/configuration v1.0.6/go.mod h1:yPNOOaOji5L62LmXunqn2B4MdTxN1BOm0aegGXg0W6c=
+github.com/go-netcore/abs v1.0.9 h1:xPZWAxAZKFGZ60VZhyXtugy6sVQBEyYRM4ust5qh6Sc=
+github.com/go-netcore/abs v1.0.9/go.mod h1:m763aXArZx1DI/6FWhZwN83EOpfCQwzUV3UoUdqwLLg=
+github.com/go-netcore/configuration v1.0.7 h1:F/vEXo6nogVdVGuoPGspWlPs0AGhc5lwK2jkpcq6Ljs=
+github.com/go-netcore/configuration v1.0.7/go.mod h1:4EaCry0uWW2RUNUsqnxAu+7vU9BVOBDOJx20+VpmA2s=
 github.com/go-netcore/core v1.0.8 h1:vqt98jsubDFfR98Ow9vKyqPwqBX+FvYYOjlopx3Ud/s=
 github.com/go-netcore/core v1.0.8/go.mod h1:3Eb7PeSKTPJ3LRe/Zt//QQ6cVlZ8qqj+xfc6SadppdE=
 github.com/go-netcore/ginject v1.0.8 h1:9h5FvGbrruaJxtF/8BqKwU7bkFKwtmaz5+tpq9nHw1Y=
